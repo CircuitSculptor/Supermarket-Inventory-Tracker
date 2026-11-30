@@ -79,8 +79,9 @@ def capture_loop():
             start_time = time.time()
             
             # Grab raw frame data array
-            frame_rgb = picam2.capture_array()
-            frame = cv2.cvtColor(frame_rgb, cv2.COLOR_RGB2BGR)
+            #frame_rgb = picam2.capture_array()
+            #frame = cv2.cvtColor(frame_rgb, cv2.COLOR_RGB2BGR)
+            frame = picam2.capture_array()
             
             # --- YOUR IMAGE PROCESSING LOGIC GOES HERE ---
             # You can perform edge detection, tracking, or color filtering right here
